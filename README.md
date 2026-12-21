@@ -9,6 +9,6 @@ Senior backend engineer from Fortaleza, Brazil. Before code, I studied law and w
 
 **Stack:** Node.js · TypeScript · NestJS · PostgreSQL · Redis · BullMQ · RabbitMQ · Docker
 
-**Public projects worth a look:** [crypto-alert](https://github.com/duroteus/crypto-alert) (event-driven pipeline), [auth-nest](https://github.com/duroteus/auth-nest) (sessions + authorization), [design-patterns](https://github.com/duroteus/design-patterns) (patterns from real backend problems), [semantic-search-api](https://github.com/duroteus/semantic-search-api) (RAG with pgvector).
+**Public projects worth a look:** [Drawn-to-Scale](https://github.com/duroteus/drawn-to-scale) (system design game),[crypto-alert](https://github.com/duroteus/crypto-alert) (event-driven pipeline), [auth-nest](https://github.com/duroteus/auth-nest) (sessions + authorization), [design-patterns](https://github.com/duroteus/design-patterns) (patterns from real backend problems), [semantic-search-api](https://github.com/duroteus/semantic-search-api) (RAG with pgvector).
 
 [LinkedIn](https://www.linkedin.com/in/gustavo-aragao/)

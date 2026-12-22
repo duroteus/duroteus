@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1080 264" width="1080" height="264" role="img" aria-labelledby="title desc">
+  <title id="title">Gustavo Aragão — Senior Backend Engineer</title>
+  <desc id="desc">A load balancer routes requests to two application servers that share a database.</desc>
+  <style>
+    .packet { stroke: #ffbf69; stroke-width: 6; stroke-dasharray: 7 158; stroke-linecap: round }
+    @media (prefers-reduced-motion: no-preference) {
+      .packet { animation: route 5.5s linear infinite }
+      @keyframes route { to { stroke-dashoffset: -370 } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".35">
+      <stop stop-color="#0b172c"/>
+      <stop offset="1" stop-color="#112449"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop offset=".66" stop-color="#0b172c"/>
+      <stop offset="1" stop-color="#0b172c" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#467cf1" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#467cf1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="face">
+      <stop stop-color="#7297fa"/>
+      <stop offset="1" stop-color="#a9c7ff"/>
+    </linearGradient>
+    <linearGradient id="side">
+      <stop stop-color="#5371da"/>
+      <stop offset="1" stop-color="#344995"/>
+    </linearGradient>
+    <linearGradient id="aqua">
+      <stop stop-color="#258c9b"/>
+      <stop offset=".33" stop-color="#50e3ce"/>
+      <stop offset=".68" stop-color="#2ab8b5"/>
+      <stop offset="1" stop-color="#146d87"/>
+    </linearGradient>
+    <pattern id="grid" width="72" height="36" patternUnits="userSpaceOnUse" x="28" y="12">
+      <path d="M0 0L72 36M0 36L72 0" stroke="#80a4fc" opacity=".2"/>
+      <circle cx="36" cy="18" r="1.5" fill="#94baff" opacity=".42"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="1080" height="264" rx="20"/></clipPath>
+    <g id="rack" stroke="#192f62" stroke-width="2.4" stroke-linejoin="round">
+      <path fill="url(#face)" d="M-39 -17L0 2V20L-39 1Z"/>
+      <path fill="url(#side)" d="M0 2L39 -17V1L0 20Z"/>
+      <path fill="#c9dbff" d="M0 -36L39 -17L0 2L-39 -17Z"/>
+      <path d="M-32 -5L-17 2M9 6L31 -5" stroke-linecap="round" stroke-width="3.5"/>
+      <circle cx="-8" cy="7" r="2.7" fill="#c9fff7" stroke="none"/>
+    </g>
+    <g id="server">
+      <path d="M-49 2L0 26L49 2L0 -22Z" fill="#091126" opacity=".78"/>
+      <use xlink:href="#rack"/>
+      <use xlink:href="#rack" y="-19"/>
+      <use xlink:href="#rack" y="-38"/>
+      <path d="M-34 -55L0 -39L34 -55" fill="none" stroke="#fff" stroke-width="2"/>
+    </g>
+    <g id="disk" stroke="#12375b" stroke-width="2.5">
+      <path d="M-42 -17V2a42 18 0 0 0 84 0V-17" fill="url(#aqua)"/>
+      <ellipse cy="-17" rx="42" ry="18" fill="#92f5e1"/>
+      <circle cx="-28" cy="6" r="2.5" fill="#ddffff" stroke="none"/>
+    </g>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="1080" height="264" fill="url(#night)"/>
+    <ellipse cx="820" cy="144" rx="325" ry="210" fill="url(#light)"/>
+    <rect width="1080" height="264" fill="url(#grid)"/>
+    <rect x="0" width="690" height="264" fill="url(#fade)"/>
+    <g transform="translate(41 16) scale(.95 .91)">
+      <g fill="none" stroke-linejoin="round">
+        <path d="M576 108L676 158L820 86L964 158L820 230L676 158" stroke="#5377d7" stroke-width="9" opacity=".3"/>
+        <path d="M576 108L676 158L820 86L964 158L820 230L676 158" stroke="#91bdff" stroke-width="2.5"/>
+        <path class="packet" stroke-dashoffset="-40" d="M576 108L676 158L820 86L964 158"/>
+        <path class="packet" stroke-dashoffset="-40" d="M676 158L820 230L964 158"/>
+      </g>
+      <circle cx="576" cy="108" r="7" fill="#ffbf69"/>
+      <circle cx="576" cy="108" r="13" fill="none" stroke="#ffbf69" stroke-width="1.6" opacity=".55"/>
+      <!-- Load balancer -->
+      <g transform="translate(676 158)" stroke="#142953" stroke-width="2.5" stroke-linejoin="round">
+        <path d="M-58 0L0 29L58 0L0 -29Z" fill="#08112a" opacity=".8" stroke="none"/>
+        <path d="M-48 -24L0 0V21L-48 -3Z" fill="url(#face)"/>
+        <path d="M48 -24L0 0V21L48 -3Z" fill="url(#side)"/>
+        <path d="M-48 -24L0 0L48 -24L0 -48Z" fill="#d3e6ff"/>
+        <path d="M-23 -24H-10L6 -33H19M-10 -24L6 -15H19" fill="none" stroke-width="4"/>
+        <g fill="#193465" stroke="none">
+          <circle cx="-23" cy="-24" r="5"/><circle cx="19" cy="-33" r="5"/><circle cx="19" cy="-15" r="5"/>
+        </g>
+        <path d="M-39 -9L-20 0M10 5L38 -9" stroke-linecap="round" stroke-width="4"/>
+        <circle cx="-10" cy="5" r="3" fill="#bcfff6" stroke="none"/>
+      </g>
+      <!-- Two paths to one database -->
+      <use xlink:href="#server" x="820" y="86"/>
+      <use xlink:href="#server" x="820" y="230"/>
+      <g transform="translate(964 158)">
+        <ellipse rx="49" ry="24" cy="3" fill="#08152e" opacity=".8"/>
+        <use xlink:href="#disk"/>
+        <use xlink:href="#disk" y="-20"/>
+        <use xlink:href="#disk" y="-40"/>
+        <ellipse cy="-57" rx="34" ry="12.5" fill="none" stroke="#ccfff0" stroke-width="2"/>
+      </g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="49" y="129" textLength="469" lengthAdjust="spacingAndGlyphs" fill="#f4f8ff" font-size="66" font-weight="700" letter-spacing="-2.5">Gustavo Aragão</text>
+      <text x="96" y="184" textLength="389" lengthAdjust="spacingAndGlyphs" fill="#79f0da" font-size="34" font-weight="500" letter-spacing="-.6">Senior Backend Engineer</text>
+    </g>
+    <path d="M55 164L66 174L55 184M69 184H82" fill="none" stroke="#ffbf69" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
